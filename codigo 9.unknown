@@ -1,0 +1,30 @@
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main() {
+    int n, m;
+    cout << "Tamano vector A: ";
+    cin >> n;
+    cout << "Tamano vector B: ";
+    cin >> m;
+
+    vector<int> A(n), B(m), C(n+m);
+
+    for (int i = 0; i < n; i++) cin >> A[i];
+    for (int i = 0; i < m; i++) cin >> B[i];
+
+    for (int i = 0; i < n; i++)
+        C[i] = A[i];
+
+    for (int i = 0; i < m; i++)
+        C[n + i] = B[i];
+
+    cout << "Vector concatenado:\n";
+    for (int x : C) cout << x << " ";
+
+    return 0;
+}
+
+
+
